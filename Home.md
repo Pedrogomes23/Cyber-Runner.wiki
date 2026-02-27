@@ -1,4 +1,4 @@
-![alt](https://pedrogomes23.github.io/Cyber-Runner/cyberrunner.jpg)# ⚡ CYBER RUNNER
+![alt](https://pedrogomes23.github.io/Cyber-Runner/cyberrunner.jpg) ⚡ CYBER RUNNER
 
 > **"A diversão não deveria custar sua bateria."**
 
