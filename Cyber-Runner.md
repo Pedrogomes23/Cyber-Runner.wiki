@@ -10,7 +10,6 @@ O **Cyber Runner** é um runner infinito minimalista que roda direto no seu nave
 
 1. [**Mecânicas de Jogo**](Mecanicas-de-Jogo) - Como jogar e pontuar.
 2. [**Engenharia de Bateria**](Economia-de-Energia) - Por que somos tão leves?
-3. [**Guia de Desenvolvimento**](Contribuir) - Ajude a otimizar o código.
 
 ---
 
