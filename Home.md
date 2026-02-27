@@ -1,4 +1,5 @@
-<img src="https://pedrogomes23.github.io/Cyber-Runner/cyberrunner.jpg" width="58" height="56"/>⚡ CYBER RUNNER
+<img src="https://pedrogomes23.github.io/Cyber-Runner/cyberrunner.jpg" width="58" height="56"/>
+⚡ CYBER RUNNER
 
 > **"A diversão não deveria custar sua bateria."**
 
