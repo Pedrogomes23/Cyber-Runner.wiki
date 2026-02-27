@@ -18,4 +18,4 @@ Sobreviva sem descarregar seu dispositivo.
 ## [🏃 ENTRAR NO FLUXO](https://pedrogomes23.github.io/Cyber-Runner/)
 
 ---
-*High speed. Low power. Cyber Runner Startup © 2026*
+*High speed. Low power. Startup © 2026*
